@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gun Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <h1>Target Shooter</h1>
+      <p>Click the moving target to score points before time runs out.</p>
+    </header>
+    <section class="hud">
+      <div class="status"><span>Score:</span> <strong id="score">0</strong></div>
+      <div class="status"><span>Time:</span> <strong id="timer">30</strong>s</div>
+      <button id="restart">Restart</button>
+    </section>
+    <section class="game-area">
+      <canvas id="gameCanvas" width="800" height="450"></canvas>
+    </section>
+    <footer>
+      <p>Use your mouse to aim and click the target.</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

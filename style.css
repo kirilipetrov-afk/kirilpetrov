@@ -1,0 +1,90 @@
+:root {
+  --bg: #101820;
+  --panel: #1f2937;
+  --text: #edf2f7;
+  --accent: #faa61a;
+  --target: #e53e3e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, sans-serif;
+  background: radial-gradient(circle at top, #283046 0%, var(--bg) 100%);
+  color: var(--text);
+}
+
+.game-shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header,
+footer {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+p {
+  margin: 0;
+  color: #cbd5e1;
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.status {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-size: 1rem;
+}
+
+button {
+  border: none;
+  background: var(--accent);
+  color: #111827;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.game-area {
+  display: grid;
+  place-items: center;
+}
+
+canvas {
+  border-radius: 22px;
+  border: 2px solid rgba(255,255,255,0.14);
+  background: linear-gradient(180deg, #1a2230 0%, #121827 100%);
+  box-shadow: 0 28px 60px rgba(0,0,0,0.35);
+  max-width: 100%;
+}
+
+footer {
+  color: #94a3b8;
+}
